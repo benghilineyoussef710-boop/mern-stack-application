@@ -1,0 +1,16 @@
+.item2{
+    width: 350px;
+    cursor: pointer;
+}
+.item2 img{
+    width: 150px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.item2 p{
+    margin: 6px 0px;
+}
+.item2-prices{
+    display: flex;
+    gap: 20px;
+}

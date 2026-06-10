@@ -1,0 +1,85 @@
+.popular2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    height: 90vh;
+}
+.popular2-item{
+    gap: 10px;
+}
+.popular2 h1{
+    color: #171717;
+    font-size: 50 px;
+    font-weight: 600;
+}
+.popular2 hr{
+    width: 200px;
+    height: 6px;
+    border-radius: 10px;
+    background: #ffffff;
+
+}
+.popular2-item{
+    margin-top: 50px;
+    display: flex;
+    gap: 30px;
+   
+}
+@media(max-width:1280px){
+    .popular2{
+        height: 70vh;
+    }
+    .popular2 h1{
+        font-size: 40px;
+    }
+    .popular2 hr{
+        width: 160px;
+        height: 4px;
+    }
+    .popular2-item{
+        gap: 20px;
+        margin-top: 30px;
+    }
+}
+@media(max-width:1024px){
+    .popular2{
+        height: 60vh;
+    }
+    .popular2 h1{
+        font-size: 30px;
+    }
+    .popular2 hr{
+        width: 120px;
+        height: 3px;
+    }
+    .popular2-item{
+        gap: 15px;
+        margin-top: 20px;
+    }
+}
+@media(max-width:800px){
+    .popular2{
+        height: 15vh;
+        gap: 6px;
+    }
+    .popular2 h1{
+        font-size: 30px;
+    }
+    .popular2 hr{
+        width: 100px;
+       
+    }
+    .popular2-item{
+        gap: 5px;
+   }
+}
+@media(max-width:500px){
+    .popular2{
+        height: 90vh;
+    }
+    .popular2-item{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+}
